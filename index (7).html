@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html lang="pt-MZ">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Bitcoin Cash para Moçambique · Dinheiro que atravessa o oceano</title>
+<meta content="Guia em português sobre Bitcoin Cash: das origens aos CashTokens e cofres pós-quânticos. Feito para leitores de Moçambique." name="description"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='5' fill='%230B3C49'/%3E%3Ccircle cx='5' cy='5' r='2.4' fill='%23F5B700'/%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&amp;family=Literata:opsz,wght@7..72,400;7..72,600&amp;display=swap" id="gf" rel="stylesheet"/>
+<style>
+:root{--ocean:#0B3C49;--ink:#10252C;--bg:#EAF3F2;--panel:#fff;--sun:#F5B700;--hib:#C2185B;--leaf:#2F7D4F;--mute:#4E6A72;--line:#C9DAD8;
+--d:'Bricolage Grotesque','Trebuchet MS',sans-serif;--b:'Literata',Georgia,serif}
+@media(prefers-color-scheme:dark){:root{--ink:#E6F1F0;--bg:#071F27;--panel:#0D2F3A;--mute:#9DBBC1;--line:#1D4753}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 var(--b)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:var(--d);line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,8vw,5.4rem);font-weight:800}h2{font-size:clamp(1.9rem,4.5vw,3rem);font-weight:800}h3{font-size:1.3rem}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--ocean);color:#fff;font-family:var(--d)}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;padding:10px 22px;white-space:nowrap}
+nav a{text-decoration:none;font-size:.95rem;opacity:.85}nav a:hover{opacity:1;color:var(--sun)}nav b{margin-right:auto;display:flex;gap:8px;align-items:center}
+.hero{background:var(--ocean);color:#fff;position:relative;overflow:hidden;padding:70px 0 90px}
+.hero .pat{position:absolute;inset:0;opacity:.14}
+.hero .wrap{position:relative;display:grid;gap:30px;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero p{font-size:1.2rem;color:#D5E7E6}
+.hero h1 span{color:var(--sun)}
+.btn{display:inline-block;background:var(--sun);color:#10252C;font:700 1rem var(--d);padding:14px 22px;border-radius:999px;text-decoration:none;margin:6px 10px 6px 0}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+.coin{width:100%;max-width:380px;justify-self:center;animation:spin 60s linear infinite}
+.coin .ring{transform-origin:200px 200px;animation:spin 40s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.coin{animation:none}
+section{padding:72px 0}
+.alt-bg{background:var(--panel)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--panel);border:2px solid var(--line);border-radius:6px 26px 6px 26px;padding:24px}
+.alt-bg .card{background:var(--bg)}
+.card svg{width:100%;height:auto;margin-bottom:10px}
+.lead{font-size:1.25rem;color:var(--mute)}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:4px dashed var(--sun)}
+.tl li{position:relative;padding:0 0 30px 18px}
+.tl li::before{content:"";position:absolute;left:-39px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--hib);border:4px solid var(--bg)}
+.alt-bg .tl li::before{border-color:var(--panel)}
+.tl b{font-family:var(--d);font-size:1.15rem;color:var(--hib)}
+@media(prefers-color-scheme:dark){.tl b{color:var(--sun)}}
+.split{display:grid;gap:36px;grid-template-columns:1fr 1fr;align-items:center}
+.vault{background:var(--ocean);color:#fff;border-radius:8px 40px 8px 40px;padding:34px}
+.vault p{color:#D5E7E6}
+.tag{display:inline-block;background:var(--leaf);color:#fff;font:700 .85rem var(--d);padding:3px 12px;border-radius:99px;margin-bottom:10px}
+details{background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:14px 20px;margin-bottom:12px}
+summary{font:700 1.1rem var(--d);cursor:pointer}details[open]{border-color:var(--sun)}
+.warn{border-left:8px solid var(--hib);background:var(--panel);padding:20px 24px;border-radius:4px 20px 20px 4px}
+.sim{background:var(--panel);border:2px solid var(--line);border-radius:20px;padding:24px}
+.sim input{width:100%;accent-color:var(--hib)}
+.sim output{font:800 2.4rem var(--d);color:var(--hib)}
+@media(prefers-color-scheme:dark){.sim output{color:var(--sun)}}
+footer{background:var(--ocean);color:#D5E7E6;padding:40px 0;font-size:.95rem}
+footer code{background:#ffffff1f;padding:2px 8px;border-radius:6px;word-break:break-all}
+@media(max-width:780px){.hero .wrap,.split{grid-template-columns:1fr}.hero{padding:50px 0 60px}body{font-size:17px}}
+
+button.btn{border:0;cursor:pointer}section .btn.alt{color:var(--ink);border:2px solid var(--ink)}
+.lang{display:flex;gap:6px}.lang button{font:700 .85rem var(--d);background:transparent;color:#fff;border:2px solid #ffffff66;border-radius:99px;padding:4px 11px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--sun);color:#10252C;border-color:var(--sun)}
+[hidden]{display:none!important}
+.controls input{width:100%;max-width:520px;font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.mlist{padding-left:20px}
+#mapbox iframe{width:100%;height:420px;border:3px solid var(--line);border-radius:20px;margin:14px 0}
+#poster{max-width:520px;margin:26px auto 0;background:var(--ocean);color:#fff;border:8px solid var(--sun);border-radius:8px 40px 8px 40px;text-align:center;padding:26px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#poster p{margin:0 auto 8px}#qr{background:#fff;padding:14px;border-radius:12px;max-width:320px;margin:0 auto 14px}#qr svg{width:100%;height:auto;display:block}#pa{word-break:break-all;font-size:.8rem}
+.lite .pat,.lite .hero .coin,.lite .split>svg,.lite .card svg{display:none}.lite .hero .wrap{grid-template-columns:1fr}.lite *{animation:none!important}
+@media print{nav,header,footer,section:not(#cartaz),#cartaz .controls{display:none!important}#cartaz{padding:0;background:#fff}}
+.wgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.wl{display:block;text-decoration:none;background:var(--panel);border:2px solid var(--line);border-radius:6px 22px 6px 22px;padding:16px}.wl:hover{border-color:var(--sun)}
+.wl b{font:700 1.1rem var(--d);display:block}.wl small{color:var(--mute);font-size:.9rem;line-height:1.4;display:block}
+#fqr{background:#fff;padding:8px;width:140px;border-radius:8px;margin-top:10px}#fqr svg{width:100%;height:auto;display:block}
+footer .btn{padding:6px 14px;font-size:.85rem}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="logo" viewbox="0 0 400 400">
+<circle cx="200" cy="200" fill="#0B3C49" r="190" stroke="#F5B700" stroke-width="10"></circle>
+<g class="ring" fill="#F5B700">
+<path d="M200 22l16 60h-32zM200 378l16-60h-32zM22 200l60-16v32zM378 200l-60-16v32z"></path>
+<path d="M74 74l52 30-22 22zM326 74l-30 52-22-22zM74 326l30-52 22 22zM326 326l-52-30 22-22z" opacity=".7"></path></g>
+<circle cx="200" cy="200" fill="#F5B700" r="105"></circle>
+<circle cx="200" cy="200" fill="none" r="92" stroke="#0B3C49" stroke-dasharray="3 9" stroke-linecap="round" stroke-width="3"></circle>
+<path d="M188 285c4-40 2-62-4-84-18-4-40-14-52-28 20 6 38 4 52-2-14-10-22-24-24-38 18 14 32 20 44 20 12 0 26-6 44-20-2 14-10 28-24 38 14 6 32 8 52 2-12 14-34 24-52 28-6 22-8 44-4 84z" fill="#0B3C49"></path>
+<path d="M120 285h160" stroke="#0B3C49" stroke-linecap="round" stroke-width="8"></path>
+<circle cx="200" cy="120" fill="#C2185B" r="14"></circle>
+</symbol>
+<pattern height="60" id="capulana" patternunits="userSpaceOnUse" width="60">
+<circle cx="30" cy="30" fill="none" r="22" stroke="#fff" stroke-width="3"></circle>
+<circle cx="30" cy="30" fill="#F5B700" r="10"></circle>
+<path d="M0 0l12 12M60 0L48 12M0 60l12-48M60 60L48 48" stroke="#fff" stroke-width="3"></path>
+</pattern>
+</defs></svg>
+<nav aria-label="Secções"><div class="wrap">
+<b><svg height="30" width="30"><use href="#logo"></use></svg> Moeda Bússola</b>
+<a data-i="0" href="#oque">O que é</a><a data-i="1" href="#como">Como funciona</a><a data-i="2" href="#historia">História</a><a data-i="3" href="#tokens">CashTokens</a><a data-i="4" href="#quantico">Cofres pós-quânticos</a><a data-i="5" href="#mz">Em Moçambique</a><a data-i="6" href="#seguranca">Segurança</a><a data-i="7" href="#ouvir">Ouvir</a><a data-i="8" href="#mapa">Mapa</a><a data-i="9" href="#cartaz">Cartaz</a><a data-i="10" href="#faq">Perguntas</a><span class="lang"><button aria-pressed="true" data-l="pt">PT</button><button aria-pressed="false" data-l="ts">XC</button><button aria-pressed="false" data-l="en">EN</button><button aria-pressed="false" id="lite" title="Modo leve / Data-light">Lite</button></span>
+</div></nav>
+<header class="hero">
+<svg aria-hidden="true" class="pat" height="100%" width="100%"><rect fill="url(#capulana)" height="100%" width="100%"></rect></svg>
+<div class="wrap">
+<div>
+<h1 data-i="11">Dinheiro que <span>atravessa o oceano</span> em segundos.</h1>
+<p data-i="12">Bitcoin Cash (BCH) é dinheiro digital feito para pagamentos do dia a dia: do mercado de Xipamanine à família na África do Sul, sem banco no meio e sem taxas pesadas.</p>
+<a class="btn" data-i="13" href="#oque">Começar a aprender</a><a class="btn alt" data-i="14" href="#mz">Ver o uso em Moçambique</a>
+</div>
+<svg aria-label="Logótipo Moeda Bússola: um embondeiro dentro de um sol-bússola" class="coin" role="img" viewbox="0 0 400 400"><use href="#logo"></use></svg>
+</div>
+</header>
+<section id="oque"><div class="wrap">
+<h2 data-i="15">O que é Bitcoin Cash?</h2>
+<p class="lead" data-i="16">Pense em dinheiro vivo, mas dentro do telemóvel e que pode ir para qualquer pessoa do mundo.</p>
+<div class="grid">
+<div class="card"><h3 data-i="17">Sem intermediário</h3><p data-i="18">Você envia diretamente à outra pessoa. Nenhum banco ou empresa tem de autorizar o pagamento.</p></div>
+<div class="card"><h3 data-i="19">Rápido e barato</h3><p data-i="20">Uma transferência costuma custar uma fração de cêntimo e a primeira confirmação chega em cerca de 10 minutos. Pagamentos pequenos já podem ser aceites logo.</p></div>
+<div class="card"><h3 data-i="21">Você guarda as chaves</h3><p data-i="22">Quem controla as suas “chaves” controla o dinheiro. Ninguém pode congelar a sua carteira.</p></div>
+<div class="card"><h3 data-i="23">Oferta limitada</h3><p data-i="24">Só existirão 21 milhões de BCH. Ninguém pode imprimir mais, por isso a regra é igual para todos.</p></div>
+</div></div></section>
+<section class="alt-bg" id="como"><div class="wrap">
+<h2 data-i="25">Como funciona, em desenho</h2>
+<div class="split">
+<svg aria-label="Diagrama: uma pessoa em Maputo envia BCH através da rede para outra pessoa em Joanesburgo" role="img" viewbox="0 0 460 280">
+<path d="M0 220q60-24 120 0t120 0 120 0 100 0v60H0z" fill="#0B3C49" opacity=".18"></path>
+<path d="M0 238q60-24 120 0t120 0 120 0 100 0v42H0z" fill="#0B3C49" opacity=".28"></path>
+<g class="net" fill="none" stroke="#0B3C49" stroke-dasharray="6 8" stroke-width="3"><path d="M70 120L170 60 290 70 390 120M170 60L230 130 290 70M70 120L230 130 390 120"></path></g>
+<g fill="#F5B700" stroke="#0B3C49" stroke-width="3"><circle cx="170" cy="60" r="11"></circle><circle cx="290" cy="70" r="11"></circle><circle cx="230" cy="130" r="11"></circle></g>
+<rect fill="#0B3C49" height="112" rx="12" width="64" x="38" y="104"></rect><circle cx="70" cy="160" fill="#F5B700" r="16"></circle><text fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle" x="70" y="240">Maputo</text>
+<rect fill="#0B3C49" height="112" rx="12" width="64" x="358" y="104"></rect><circle cx="390" cy="160" fill="#C2185B" r="16"></circle><text fill="currentColor" font-family="sans-serif" font-size="14" text-anchor="middle" x="390" y="240">Joanesburgo</text>
+</svg>
+<div>
+<p data-i="26"><b>1.</b> Você escolhe o valor e lê o código QR da outra pessoa.</p>
+<p data-i="27"><b>2.</b> A sua carteira assina o pagamento com a sua chave secreta, como uma assinatura que ninguém consegue imitar.</p>
+<p data-i="28"><b>3.</b> Milhares de computadores (mineradores) confirmam e juntam o pagamento num “bloco”. Os blocos formam uma corrente pública, a <i>blockchain</i>, que ninguém consegue alterar.</p>
+<p data-i="29"><b>4.</b> A outra pessoa vê o dinheiro na carteira dela.</p>
+</div></div></div></section>
+<section id="historia"><div class="wrap">
+<h2 data-i="30">Uma história em datas</h2>
+<ol class="tl">
+<li data-i="31"><b>2008 · O papel que começou tudo</b><br/>Alguém com o nome Satoshi Nakamoto publica a ideia de um “dinheiro eletrónico de pessoa para pessoa”.</li>
+<li data-i="32"><b>2009 · Nasce o Bitcoin</b><br/>A rede arranca. Os primeiros anos são de experiência e de comunidade pequena.</li>
+<li data-i="33"><b>2015–2017 · A grande discussão</b><br/>Com mais utilizadores, os blocos enchem, as taxas sobem e os pagamentos ficam lentos. Parte da comunidade quer blocos maiores para manter o Bitcoin como dinheiro de todos os dias.</li>
+<li data-i="34"><b>1 de agosto de 2017 · Nasce o Bitcoin Cash</b><br/>A rede divide-se. O BCH continua com a mesma história até esse dia, mas com blocos maiores e foco em pagamentos.</li>
+<li data-i="35"><b>2018–2020 · Amadurecer</b><br/>Novos endereços mais fáceis de ler (CashAddr), assinaturas Schnorr e um ajuste de dificuldade mais estável (ASERT) tornam a rede mais robusta.</li>
+<li data-i="36"><b>2022–2023 · Contratos mais inteligentes</b><br/>A rede ganha ferramentas para contratos programáveis, e em maio de 2023 chegam os <b>CashTokens</b>.</li>
+<li data-i="37"><b>2025 em diante · Mais capacidade</b><br/>Novos limites e matemática melhorada na máquina virtual permitem contratos mais ricos, e a investigação em segurança pós-quântica ganha força.</li>
+</ol>
+<p><small data-i="38" style="color:var(--mute)">Datas e detalhes técnicos devem ser confirmados nas fontes oficiais antes de publicar. A rede evolui todos os anos.</small></p>
+</div></section>
+<section class="alt-bg" id="tokens"><div class="wrap">
+<span class="tag" data-i="39">Novidade</span>
+<h2 data-i="40">CashTokens: a árvore que dá frutos</h2>
+<div class="split">
+<div>
+<p data-i="41">Com os CashTokens, qualquer pessoa pode criar as suas próprias “fichas” dentro da rede Bitcoin Cash: pontos de fidelidade de uma loja, bilhetes para um evento, recibos, moedas de comunidade ou até certificados.</p>
+<p data-i="42">Tudo viaja com a mesma rapidez e baixo custo do BCH, e fica seguro na mesma rede. Não é preciso construir uma rede nova.</p>
+<p data-i="43"><b>Exemplo:</b> uma cooperativa de pescadores emite uma ficha por cada 10 kg de peixe entregues. As fichas podem ser trocadas na loja da cooperativa.</p>
+</div>
+<svg aria-label="Embondeiro cujos ramos dão fichas coloridas" role="img" viewbox="0 0 360 320">
+<path d="M165 300c6-70 2-110-8-150-30-6-60-26-76-48 36 10 62 6 82-4-22-16-30-40-34-62 28 24 50 34 70 34s42-10 70-34c-4 22-12 46-34 62 20 10 46 14 82 4-16 22-46 42-76 48-10 40-14 80-8 150z" fill="#0B3C49" opacity=".9" transform="translate(-18 6) scale(.95)"></path>
+<g stroke="#10252C" stroke-width="3"><circle cx="86" cy="62" fill="#F5B700" r="20"></circle><circle cx="170" cy="30" fill="#C2185B" r="20"></circle><circle cx="255" cy="58" fill="#2F7D4F" r="20"></circle><circle cx="130" cy="100" fill="#C2185B" r="20"></circle><circle cx="218" cy="106" fill="#F5B700" r="20"></circle></g>
+<g fill="#10252C" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle"><text x="86" y="67">★</text><text fill="#fff" x="170" y="35">♥</text><text fill="#fff" x="255" y="63">◆</text><text fill="#fff" x="130" y="105">●</text><text x="218" y="111">▲</text></g>
+<path d="M60 300h260" stroke="#2F7D4F" stroke-linecap="round" stroke-width="8"></path>
+</svg>
+</div></div></section>
+<section id="quantico"><div class="wrap">
+<span class="tag" data-i="44">Futuro</span>
+<h2 data-i="45">Cofres pós-quânticos</h2>
+<div class="vault"><div class="split">
+<div>
+<p data-i="46">Um dia, computadores quânticos muito poderosos poderão conseguir quebrar parte da matemática que protege hoje as assinaturas digitais, em todas as criptomoedas e em muitos sistemas de internet.</p>
+<p data-i="47">A comunidade BCH está a investigar e a construir <b>cofres</b>: contratos que guardam o dinheiro com assinaturas baseadas em funções <i>hash</i>, que se acredita resistirem a esses computadores. Como o BCH tem contratos programáveis, estes cofres podem ser criados sem mudar toda a rede.</p>
+<p data-i="48">Isto não é urgente para quem usa BCH hoje, mas mostra que a rede está a preparar-se a longo prazo.</p>
+</div>
+<svg aria-label="Cofre redondo com sol-bússola e um escudo" role="img" viewbox="0 0 300 260">
+<circle cx="150" cy="130" fill="#F5B700" r="108"></circle><circle cx="150" cy="130" fill="#0B3C49" r="86" stroke="#fff" stroke-dasharray="2 12" stroke-linecap="round" stroke-width="4"></circle>
+<path d="M150 66l8 40 40 8-40 8-8 40-8-40-40-8 40-8z" fill="#F5B700"></path><circle cx="150" cy="114" fill="#C2185B" r="12"></circle>
+<path d="M240 52c20 8 36 8 44 6 0 40-14 62-44 78-30-16-44-38-44-78 8 2 24 2 44-6z" fill="#2F7D4F" stroke="#fff" stroke-width="4" transform="translate(-30 80) scale(.7)"></path>
+</svg>
+</div></div>
+</div></section>
+<section class="alt-bg" id="mz"><div class="wrap">
+<h2 data-i="49">BCH em Moçambique</h2>
+<p class="lead" data-i="50">Aqui o dinheiro já é digital, e o BCH junta-se a essa realidade.</p>
+<div class="grid">
+<div class="card"><h3 data-i="51">Comércio</h3><p data-i="52">Lojas, barracas e prestadores de serviços podem aceitar BCH com um QR e sem máquina de cartões.</p></div>
+<div class="card"><h3 data-i="53">Remessas</h3><p data-i="54">Famílias que recebem dinheiro de fora podem poupar nas comissões e esperar muito menos.</p></div>
+<div class="card"><h3 data-i="55">Comunidade</h3><p data-i="56">Grupos em Maputo e Matola fazem formação presencial e ajudam comerciantes a começar.</p></div>
+</div>
+<div class="sim"><h3 data-i="57">Quanto fica no bolso? (simulador)</h3>
+<label for="v"><span class="t" data-i="58">Valor a enviar:</span> <output id="o"></output> MZN</label>
+<input id="v" max="50000" min="500" step="500" type="range" value="5000"/>
+<p><label for="p"><span class="t" data-i="59">Comissão atual (%):</span></label> <input id="p" max="20" min="0" step="0.5" style="width:70px;font:inherit" type="number" value="4"/> <span class="t" data-i="60">Você paga:</span> <b id="f"></b> MZN. <span class="t" data-i="61">Em BCH, a taxa de rede costuma ser de cêntimos.</span></p>
+<small data-i="62" style="color:var(--mute)">Ilustração. As taxas reais dependem do serviço, e o preço do BCH em meticais varia.</small></div>
+</div></section>
+<section id="seguranca"><div class="wrap">
+<h2 data-i="63">Comece com segurança</h2>
+<div class="grid">
+<div class="card"><h3 data-i="64">1. Instale uma carteira</h3><p data-i="65">Escolha uma carteira conhecida e descarregue-a só da loja oficial ou do site oficial.</p></div>
+<div class="card"><h3 data-i="66">2. Guarde as 12 palavras</h3><p data-i="67">Escreva-as em papel. Ninguém, nem a equipa da carteira, deve pedi-las. Nunca as fotografe nem partilhe.</p></div>
+<div class="card"><h3 data-i="68">3. Comece pequeno</h3><p data-i="69">Faça um primeiro pagamento de valor baixo para aprender, antes de usar valores maiores.</p></div>
+</div>
+<p></p>
+<h3 data-k="wal_h"></h3><p data-k="wal_p"></p>
+<div class="wgrid"><a class="wl" href="https://selene.cash" target="_blank" rel="noopener noreferrer"><b>Selene</b><small data-k="sel"></small></a><a class="wl" href="https://www.paytaca.com" target="_blank" rel="noopener noreferrer"><b>Paytaca</b><small data-k="pay"></small></a><a class="wl" href="https://cashonize.com" target="_blank" rel="noopener noreferrer"><b>Cashonize</b><small data-k="cas"></small></a><a class="wl" href="https://electroncash.org" target="_blank" rel="noopener noreferrer"><b>Electron Cash</b><small data-k="ele"></small></a><a class="wl" href="https://wallet.bitcoin.com" target="_blank" rel="noopener noreferrer"><b>Bitcoin.com Wallet</b><small data-k="btc"></small></a></div>
+<h3 data-k="off_h" style="margin-top:28px"></h3>
+<div class="wgrid"><a class="wl" href="https://bch.info" target="_blank" rel="noopener noreferrer"><b>BCH.info</b><small data-k="bchinfo"></small></a><a class="wl" href="https://bitcoincash.org" target="_blank" rel="noopener noreferrer"><b>BitcoinCash.org</b><small data-k="bco"></small></a><a class="wl" href="https://bitcoincashresearch.org" target="_blank" rel="noopener noreferrer"><b>Bitcoin Cash Research</b><small data-k="res"></small></a><a class="wl" href="https://cashtokens.org" target="_blank" rel="noopener noreferrer"><b>CashTokens.org</b><small data-k="ctk"></small></a></div>
+<p></p>
+<div class="warn" data-i="70"><b>Aviso honesto:</b> o preço do BCH sobe e desce muito. Use só dinheiro que pode arriscar, desconfie de quem promete lucros garantidos e lembre-se de que este guia é educativo, não é aconselhamento financeiro.</div>
+</div></section>
+<section class="alt-bg" id="ouvir"><div class="wrap"><h2 data-i="71">Ouvir em vez de ler</h2>
+<p class="lead" data-i="72">Escolha um capítulo e o seu telemóvel lê-o em voz alta.</p>
+<p><button class="btn" data-say="oque"><span class="t" data-i="73">O que é</span></button><button class="btn" data-say="como"><span class="t" data-i="74">Como funciona</span></button><button class="btn" data-say="tokens"><span class="t" data-i="75">CashTokens</span></button><button class="btn" data-say="quantico"><span class="t" data-i="76">Cofres pós-quânticos</span></button><button class="btn alt" id="stop"><span class="t" data-i="77">Parar</span></button></p>
+<p data-i="78" hidden="" id="nosay">Este aparelho não tem leitura em voz alta.</p>
+<small data-i="79" style="color:var(--mute)">A voz vem do seu aparelho. Em changana, uma voz portuguesa lê com sotaque.</small></div></section>
+<section id="mapa"><div class="wrap"><h2 data-i="80">Onde usar BCH: Maputo e Matola</h2>
+<p class="lead" data-i="81">Comerciantes que aceitam BCH. Quer aparecer aqui? Fale connosco.</p>
+<p><button class="btn" id="openmap"><span class="t" data-i="82">Abrir o mapa</span></button><a class="btn alt" href="https://x.com/alberdioni8406_"><span class="t" data-i="83">Registar o meu negócio</span></a></p>
+<div id="mapbox"></div><ul class="mlist" id="mlist"></ul>
+<p data-i="84" id="nomerch">Ainda não há comerciantes na lista. Seja o primeiro!</p></div></section>
+<section class="alt-bg" id="cartaz"><div class="wrap"><div class="controls"><h2 data-i="85">Cartaz para a sua loja</h2>
+<p class="lead" data-i="86">Escreva o nome do negócio e o seu endereço BCH. Imprima e cole na porta.</p>
+<p><label for="bn"><span class="t" data-i="87">Nome do negócio</span></label><br/><input id="bn" maxlength="40" placeholder="Mercearia Mama Rosa"/></p>
+<p><label for="ba"><span class="t" data-i="88">Endereço BCH</span></label><br/><input id="ba" placeholder="bitcoincash:q..."/></p>
+<p><button class="btn" id="mk"><span class="t" data-i="89">Criar cartaz</span></button><button class="btn alt" id="pr"><span class="t" data-i="90">Imprimir</span></button></p>
+<p role="alert"><span class="t" data-i="91" hidden="" id="perr">Escreva o nome e um endereço BCH válido.</span></p>
+<small data-i="92">Confira o endereço antes de imprimir: um erro envia o dinheiro para outra pessoa. Faça um pagamento de teste.</small></div>
+<div hidden="" id="poster"><svg aria-hidden="true" height="90" width="90"><use href="#logo"></use></svg><h3 data-i="93">Aceitamos Bitcoin Cash</h3><div id="qr"></div><p id="pn"></p><p id="pa"></p><p><small data-i="94">Pague com a sua carteira BCH</small></p></div></div></section>
+<section id="faq"><div class="wrap">
+<h2 data-i="95">Perguntas frequentes</h2>
+<details><summary data-i="96">Qual é a diferença entre Bitcoin e Bitcoin Cash?</summary><p data-i="97">Partilham a mesma origem até 2017. O BCH escolheu blocos maiores e taxas baixas para ser usado em pagamentos diários.</p></details>
+<details><summary data-i="98">Se eu perder o telemóvel, perco o dinheiro?</summary><p data-i="99">Não, se tiver guardado as 12 palavras de recuperação. Com elas, recupera a carteira noutro telemóvel.</p></details>
+<details><summary data-i="100">É legal usar criptomoedas em Moçambique?</summary><p data-i="101">As regras mudam. Consulte as indicações atuais do Banco de Moçambique e um profissional antes de operar como negócio.</p></details>
+<details><summary data-i="102">Preciso de internet?</summary><p data-i="103">Sim, para enviar e receber. Não precisa de conta bancária.</p></details>
+</div></section>
+<footer><div class="wrap">
+<p data-i="104"><b>Moeda Bússola</b>, um guia independente de BCH para Moçambique, feito por <b>alberdioni8406</b> sob a marca CashCompass.</p>
+<p><span data-k="don"></span> <code id="addr">bitcoincash:qzc70w42qa75zyd5r3zauttaszunxv274qlnvq9040</code> <button class="btn" id="cp" data-k="copy"></button></p><div id="fqr" aria-label="QR"></div>
+<p data-i="105">Siga: <a href="https://x.com/alberdioni8406_">@alberdioni8406_</a></p>
+</div></footer>
+<script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+const $=i=>document.getElementById(i);
+const v=$('v'),p=$('p'),o=$('o'),f=$('f');
+const LOC={pt:'pt-MZ',ts:'pt-MZ',en:'en'};let lang='pt';
+const fmt=n=>n.toLocaleString(LOC[lang],{maximumFractionDigits:0});
+function calc(){o.textContent=fmt(+v.value);f.textContent=fmt(v.value*p.value/100)}
+v.oninput=p.oninput=calc;
+const els=[...document.querySelectorAll('[data-i]')],PT=els.map(e=>e.innerHTML);
+const T={"en": ["What it is", "How it works", "History", "CashTokens", "Post-quantum vaults", "In Mozambique", "Security", "Listen", "Map", "Poster", "Questions", "Money that <span>crosses the ocean</span> in seconds.", "Bitcoin Cash (BCH) is digital money made for everyday payments: from the Xipamanine market to family in South Africa, with no bank in between and no heavy fees.", "Start learning", "See it used in Mozambique", "What is Bitcoin Cash?", "Think of cash, but inside your phone and able to go to anyone in the world.", "No middleman", "You send directly to the other person. No bank or company has to approve the payment.", "Fast and cheap", "A transfer usually costs a fraction of a cent and the first confirmation arrives in about 10 minutes. Small payments can often be accepted right away.", "You keep the keys", "Whoever controls your “keys” controls the money. Nobody can freeze your wallet.", "Limited supply", "There will only ever be 21 million BCH. Nobody can print more, so the rule is the same for everyone.", "How it works, in pictures", "<b>1.</b> You choose the amount and scan the other person’s QR code.", "<b>2.</b> Your wallet signs the payment with your secret key, like a signature nobody can fake.", "<b>3.</b> Thousands of computers (miners) confirm it and bundle the payment into a “block”. Blocks form a public chain, the <i>blockchain</i>, that nobody can alter.", "<b>4.</b> The other person sees the money in their wallet.", "A story in dates", "<b>2008 · The paper that started it all</b><br/>Someone using the name Satoshi Nakamoto publishes the idea of “peer-to-peer electronic cash”.", "<b>2009 · Bitcoin is born</b><br/>The network starts. The first years are about experiments and a small community.", "<b>2015–2017 · The big debate</b><br/>With more users, blocks fill up, fees rise and payments slow down. Part of the community wants bigger blocks so Bitcoin stays everyday money.", "<b>1 August 2017 · Bitcoin Cash is born</b><br/>The network splits. BCH keeps the same history up to that day, but with bigger blocks and a focus on payments.", "<b>2018–2020 · Growing up</b><br/>Easier-to-read addresses (CashAddr), Schnorr signatures and a steadier difficulty adjustment (ASERT) make the network more robust.", "<b>2022–2023 · Smarter contracts</b><br/>The network gains tools for programmable contracts, and in May 2023 <b>CashTokens</b> arrive.", "<b>2025 onwards · More capacity</b><br/>New limits and better maths in the virtual machine allow richer contracts, and research into post-quantum security gains momentum.", "Dates and technical details should be checked against official sources before publishing. The network changes every year.", "New", "CashTokens: the tree that bears fruit", "With CashTokens, anyone can create their own “tokens” inside the Bitcoin Cash network: shop loyalty points, event tickets, receipts, community coins or even certificates.", "Everything moves with the same speed and low cost as BCH, and stays secure on the same network. No new network is needed.", "<b>Example:</b> a fishermen’s cooperative issues one token for every 10 kg of fish delivered. The tokens can be exchanged at the cooperative’s shop.", "Future", "Post-quantum vaults", "One day, very powerful quantum computers may be able to break part of the maths that protects digital signatures today, in all cryptocurrencies and many internet systems.", "The BCH community is researching and building <b>vaults</b>: contracts that protect money with signatures based on <i>hash</i> functions, which are believed to resist those computers. Because BCH has programmable contracts, these vaults can be created without changing the whole network.", "This is not urgent for people using BCH today, but it shows the network is preparing for the long term.", "BCH in Mozambique", "Money here is already digital, and BCH joins that reality.", "Commerce", "Shops, stalls and service providers can accept BCH with a QR code and no card machine.", "Remittances", "Families receiving money from abroad can save on fees and wait much less.", "Community", "Groups in Maputo and Matola run in-person training and help merchants get started.", "How much stays in your pocket? (simulator)", "Amount to send:", "Current fee (%):", "You pay:", "With BCH, the network fee is usually just cents.", "Illustration. Real fees depend on the service, and the BCH price in meticais changes.", "Start safely", "1. Install a wallet", "Choose a well-known wallet and download it only from the official store or official website.", "2. Keep the 12 words", "Write them on paper. Nobody, not even the wallet team, should ask for them. Never photograph or share them.", "3. Start small", "Make a first low-value payment to learn, before using larger amounts.", "<b>Honest warning:</b> the BCH price goes up and down a lot. Only use money you can afford to risk, be wary of anyone promising guaranteed profits, and remember this guide is educational, not financial advice.", "Listen instead of reading", "Pick a chapter and your phone reads it aloud.", "What it is", "How it works", "CashTokens", "Post-quantum vaults", "Stop", "This device has no read-aloud feature.", "The voice comes from your device. In Changana, a Portuguese voice reads with an accent.", "Where to use BCH: Maputo and Matola", "Merchants who accept BCH. Want to be listed here? Get in touch.", "Open the map", "Register my business", "No merchants listed yet. Be the first!", "Poster for your shop", "Enter your business name and your BCH address. Print it and stick it on the door.", "Business name", "BCH address", "Create poster", "Print", "Enter the name and a valid BCH address.", "Check the address before printing: a mistake sends the money to someone else. Make a test payment.", "We accept Bitcoin Cash", "Pay with your BCH wallet", "Frequently asked questions", "What is the difference between Bitcoin and Bitcoin Cash?", "They share the same origin until 2017. BCH chose bigger blocks and low fees to be used for everyday payments.", "If I lose my phone, do I lose my money?", "No, if you kept the 12 recovery words. With them you can restore the wallet on another phone.", "Is it legal to use cryptocurrencies in Mozambique?", "The rules change. Check the current guidance from the Bank of Mozambique and consult a professional before operating as a business.", "Do I need internet?", "Yes, to send and receive. You do not need a bank account.", "<b>Moeda Bússola</b>, an independent BCH guide for Mozambique, made by <b>alberdioni8406</b> under the CashCompass brand.", "Follow: <a href='https://x.com/alberdioni8406_'>@alberdioni8406_</a>"], "ts": ["I yini", "Swi tirha njhani", "Matimu", "CashTokens", "Swihlayiselo swa post-quantum", "eMozambiki", "Vuhlayiseki", "Yingisa", "Mapa", "Cartaz", "Swivutiso", "Mali leyi <span>hundzaka lwandle</span> hi tisekondi.", "Bitcoin Cash (BCH) i mali ya digital leyi endleriweke ku hakela siku na siku: ku suka emakete ya Xipamanine ku fika eka ndyangu eAfrika-Dzonga, ku nga ri na banki naswona ku nga ri na tindleko letikulu.", "Sungula ku dyondza", "Vona ndlela yi tirhisiwaka eMozambiki", "Bitcoin Cash i yini?", "Ehleketa hi mali ya mavoko, kambe endzeni ka foni ya wena, leyi yi nga tshamaka yi ya eka munhu un'wana na un'wana emisaveni.", "Ku nga ri na munhu exikarhi", "U rhumela hi ku kongoma eka munhu un'wana. A ku na banki kumbe khampani leyi faneleke ku pfumelela ku hakela.", "Swi hatlisa, swi nga durhi", "Ku rhumela hi ntolovelo swi durha swi ri swintsongo swinene, naswona nkombiso wo sungula wu fika endzhaku ka timinete ta 10. Ku hakela lokutsongo swi nga amukeriwa hi ku hatlisa.", "U hlayisa tichavi ta wena", "Loyi a lawulaka “tichavi” ta wena u lawula mali. A nga kona loyi a nga yimisaka wallet ya wena.", "Mali yi nga ri ngopfu", "Ku ta va ni 21 wa timiliyoni ta BCH ntsena. A nga kona loyi a nga kotaka ku yi tshika, hikwalaho nawu wu fana eka hinkwavo.", "Ndlela yi tirha hi swifaniso", "<b>1.</b> U hlawula mali, u skena QR code ya munhu un'wana.", "<b>2.</b> Wallet ya wena yi sayina ku hakela hi chavi ya wena ya xihundla, ku fana ni sayino leyi nga kotekiki ku yi tekelela.", "<b>3.</b> Tikhompyuta ta magidi (vaminyi) ti tiyisisa ni ku hlanganisa ku hakela eka “bloco”. Tibloco ti vumba ketani ya vanhu hinkwavo, <i>blockchain</i>, leyi nga cinciwiki.", "<b>4.</b> Munhu un'wana u vona mali eka wallet ya yena.", "Mhaka hi masiku", "<b>2008 · Phepha leri sunguleke hinkwaswo</b><br/>Munhu loyi a tirhisaka vito ra Satoshi Nakamoto u humesa miehleketo ya “mali ya electronic ya munhu eka munhu”.", "<b>2009 · Bitcoin yi velekiwa</b><br/>Netiweke yi sungula. Malembe yo sungula i ya ku ringeta ni vaaki vatsongo.", "<b>2015–2017 · Mpikamakaneto lowukulu</b><br/>Loko vatirhisi va andza, tibloco ti tala, tindleko ti tlhandluka naswona ku hakela ku olova. Xiphemu xa vaaki va lava tibloco leti kulu leswaku Bitcoin yi sala yi ri mali ya siku na siku.", "<b>1 ya Sunguti 2017 · Bitcoin Cash yi velekiwa</b><br/>Netiweke yi hambana. BCH yi ya emahlweni ni matimu lawa ku fika siku rero, kambe yi ni tibloco leti kulu ni ku xiyisa ku hakela.", "<b>2018–2020 · Ku kula</b><br/>Tiadirese leti olovaka ku hlaya (CashAddr), tisayino ta Schnorr ni ku lulamisa ka ntlhontlho wo tshama (ASERT) swi endla netiweke yi tiya.", "<b>2022–2023 · Tikontrata ta vutlhari</b><br/>Netiweke yi kuma switirho swa tikontrata leti pulogiramiweke, naswona hi Mhawuri 2023 ku fika <b>CashTokens</b>.", "<b>2025 ku ya emahlweni · Matimba yo tala</b><br/>Mindzilakano leyintshwa ni matematika lamanene eka muchini wa virtual swi pfumelela tikontrata to tala, ni ndzavisiso wa vuhlayiseki bya post-quantum wu tiyisa.", "Masiku ni vuxokoxoko bya tekiniki swi fanele swi kamberiwa eka swihlovo swa ximfumo u nga si humesa. Netiweke yi cinca lembe na lembe.", "Leswintshwa", "CashTokens: murhi lowu tswalaka mihandzu", "Hi CashTokens, un'wana ni un'wana a nga endla “tithokeni” ta yena endzeni ka netiweke ya Bitcoin Cash: tiphoyinti ta xitolo, matikiti ya ku hlengeletana, tirisiti, mali ya vaaki ni switifiketi.", "Hinkwaswo swi famba hi ku hatlisa ni tindleko to tsongo ku fana ni BCH, naswona swi hlayiseka eka netiweke leyi fanaka. A ku fanelanga ku vumba netiweke leyintshwa.", "<b>Xikombiso:</b> koperativa ya vaphasi va tinhlampfi yi humesa thokeni yin'we eka 10 kg ni 10 kg ya tinhlampfi leti nyiketiweke. Tithokeni ti nga cincisiwa exitolweni xa koperativa.", "Vumundzuku", "Swihlayiselo swa post-quantum", "Siku rin'wana, tikhompyuta ta quantum leti nga ni matimba swinene ti nga tshama ti tsema xiphemu xa matematika lowu sivelaka tisayino ta digital namuntlha, eka tikhripto hinkwato ni swiphemu swo tala swa internet.", "Vaaki va BCH va ndzavisisa ni ku aka <b>swihlayiselo</b>: tikontrata leti sivelaka mali hi tisayino leti sekeriweke eka mintirho ya <i>hash</i>, leyi yi pfumeriwaka ku yima ehenhla ka tikhompyuta leti. Hikuva BCH yi ni tikontrata leti pulogiramiweke, swihlayiselo leswi swi nga endliwa handle ko cinca netiweke hinkwayo.", "Leswi a swi hatlisiseki eka lava tirhisaka BCH namuntlha, kambe swi kombisa leswaku netiweke yi tilulamisela vutomi byo leha.", "BCH eMozambiki", "Mali laha yi se yi ri ya digital, naswona BCH yi hlanganyela eka ntiyiso lowu.", "Vuxavisi", "Switolo, tikhonyeni ni vahakeri va mintirho va nga amukela BCH hi QR code handle ka muchini wa khadi.", "Mali leyi rhumeriwaka", "Mindyangu leyi amukelaka mali ya le handle yi nga hunguta tindleko ni ku rindza nkarhi wutsongo.", "Ntshamiseko wa vaaki", "Mintlawa ya Maputo na Matola yi endla vudyondzisi hi ku vonana yi pfuna vaxavisi ku sungula.", "Xana ku sala mali yingani? (simulator)", "Mali yo rhumela:", "Komixini ya sweswi (%):", "U hakela:", "Hi BCH, ndzhwalo wa netiweke hi ntolovelo i tisenti ntsena.", "Xifaniso. Tindleko ta ntiyiso ti titshege hi nkonhelo, naswona nxavo wa BCH hi tinmetikali wa cinca.", "Sungula hi vuhlayiseki", "1. Instala wallet", "Hlawula wallet leyi tivekaka u yi kopa ntsena evhenkeleni ya ximfumo kumbe eka sayiti ya ximfumo.", "2. Hlayisa marito ya 12", "Ma tsale eka phepha. A nga kona, ni ku nga va ntlawa wa wallet, loyi a faneleke ku ma kombela. U nga ma tekeli swifaniso kumbe ku ma avelana.", "3. Sungula hi mali yitsongo", "Endla ku hakela ko sungula ka nkoka wutsongo ku dyondza, u nga si tirhisa mali leyikulu.", "<b>Xilemukiso xa ntiyiso:</b> nxavo wa BCH wa tlhandluka ni ku fika ehansi swinene. Tirhisa mali leyi u nga yi lahlekeriwaka, tivonela lava tshembisaka vuyelo lebyi tiyisekisiweke, ni ku ehleketa leswaku gidi leri i ra dyondzo, ku nga ri xitsundzuxo xa mali.", "Yingisa ematshan'wini ya ku hlaya", "Hlawula ndzima, foni ya wena yi yi hlaya hi rito leri tlakukeke.", "I yini", "Swi tirha njhani", "CashTokens", "Swihlayiselo swa post-quantum", "Yima", "Xitirhisiwa lexi a xi na ku hlayela hi rito.", "Rito ri huma eka xitirhisiwa xa wena. Hi Xichangana, rito ra Xiputukezi ri hlaya hi xivumbeko xa rona.", "Laha ku tirhisiwaka BCH: Maputo na Matola", "Vaxavisi lava amukelaka BCH. U lava ku tshama laha? Hlanganisa na hina.", "Pfula mapa", "Tsarisa bindzu ra mina", "A ku na vaxavisi eka lisiti ku fika sweswi. Va xikarhi xo sungula!", "Cartaz ra xitolo xa wena", "Tsala vito ra bindzu ni adirese ya wena ya BCH. Yi printa u yi namarhela enyangweni.", "Vito ra bindzu", "Adirese ya BCH", "Endla cartaz", "Printa", "Tsala vito ni adirese ya BCH leyi tirhaka.", "Kambela adirese u nga si printa: xihoxo xi rhumela mali eka un'wana. Endla ku hakela ka ku ringeta.", "Hi amukela Bitcoin Cash", "Hakela hi wallet ya wena ya BCH", "Swivutiso leswi vutisiwaka ngopfu", "Ku hambana exikarhi ka Bitcoin na Bitcoin Cash i yini?", "Swi sungula ndhawu yin'we ku fika 2017. BCH yi hlawule tibloco leti kulu ni tindleko to tsongo ku tirhisiwa eka ku hakela ka siku na siku.", "Loko ndzi lahlekeriwa hi foni, xana ndzi lahlekeriwa hi mali?", "E-e, loko u hlayisile marito ya 12 ya ku vuyisa. Hi wona u nga vuyisa wallet eka foni yin'wana.", "Xana swi pfumeleriwa hi nawu ku tirhisa tikhripto eMozambiki?", "Milawu ya cinca. Kamba swiletelo swa sweswi swa Banka ya Mozambiki u vutisa ni mutivi hi ku nga si tirha ku fana ni bindzu.", "Xana ndzi lava internet?", "Ina, ku rhumela ni ku amukela. A u lavi akhawunti ya banka.", "<b>Moeda Bússola</b>, gidi leri nga tshamiki na munhu ra BCH eka Mozambiki, ri endliwe hi <b>alberdioni8406</b> ehansi ka vito ra CashCompass.", "Landzela: <a href='https://x.com/alberdioni8406_'>@alberdioni8406_</a>"]};
+const K={"wal_h": {"pt": "Carteiras para começar", "en": "Wallets to get started", "ts": "Tiwallet to sungula"}, "wal_p": {"pt": "Descarregue sempre pelo site oficial de cada carteira (links abaixo) ou pela loja oficial do telemóvel. Cuidado com cópias falsas.", "en": "Always download from each wallet’s official website (links below) or your phone’s official store. Beware of fake copies.", "ts": "Dyondza ku kopa hi sayiti ya ximfumo ya wallet yin'wana ni yin'wana (tilinki laha hansi) kumbe evhenkeleni ya ximfumo ya foni. Tivonela tikopi ta mavunwa."}, "sel": {"pt": "Simples e amiga do principiante, para telemóvel.", "en": "Simple and beginner-friendly, for phones.", "ts": "Yi olova, yi fambisana ni vasunguli, ya foni."}, "pay": {"pt": "Para telemóvel e navegador, com suporte a CashTokens.", "en": "For phones and browsers, with CashTokens support.", "ts": "Ya foni ni browser, yi seketela CashTokens."}, "cas": {"pt": "No navegador, ótima para ver e gerir CashTokens.", "en": "In the browser, great for viewing and managing CashTokens.", "ts": "Eka browser, yi lulamile ku vona ni ku lawula CashTokens."}, "ele": {"pt": "Para computador, clássica e leve. Nota: o Electrum original é para Bitcoin (BTC). Para BCH use o Electron Cash.", "en": "For computers, classic and light. Note: the original Electrum is for Bitcoin (BTC). For BCH use Electron Cash.", "ts": "Ya khompyuta, ya khale ni ya vutalo byi nga ri bohlo. Xiya: Electrum wo sungula i ya Bitcoin (BTC). Eka BCH tirhisa Electron Cash."}, "btc": {"pt": "Carteira para telemóvel. Confirme no site se a sua versão suporta BCH.", "en": "A phone wallet. Check on the site that your version supports BCH.", "ts": "Wallet ya foni. Kamba eka sayiti leswaku vuhumelerisi bya wena byi seketela BCH."}, "off_h": {"pt": "Sites oficiais para saber mais", "en": "Official sites to learn more", "ts": "Tisayiti ta ximfumo ku tiva swo tala"}, "bchinfo": {"pt": "Portal da comunidade BCH.", "en": "The BCH community portal.", "ts": "Portala ya vaaki va BCH."}, "bco": {"pt": "Site de referência do projeto Bitcoin Cash.", "en": "Reference site of the Bitcoin Cash project.", "ts": "Sayiti ya ku tshembhiwa ya vuprojeke bya Bitcoin Cash."}, "res": {"pt": "Fórum de investigação e debate técnico.", "en": "Forum for research and technical debate.", "ts": "Foramu ya ndzavisiso ni mpfumawulo wa tekiniki."}, "ctk": {"pt": "Tudo sobre CashTokens.", "en": "Everything about CashTokens.", "ts": "Hinkwaswo hi CashTokens."}, "don": {"pt": "Apoie este projeto com BCH:", "en": "Support this project with BCH:", "ts": "Seketela vuprojeke lebyi hi BCH:"}, "copy": {"pt": "Copiar", "en": "Copy", "ts": "Kopa"}, "copied": {"pt": "Copiado!", "en": "Copied!", "ts": "Ku kopiwile!"}},kels=[...document.querySelectorAll('[data-k]')],ADDR='bitcoincash:qzc70w42qa75zyd5r3zauttaszunxv274qlnvq9040';
+function setLang(l){lang=l;document.documentElement.lang=l==='pt'?'pt-MZ':l==='ts'?'ts':'en';els.forEach((e,k)=>{e.innerHTML=(l!=='pt'&&T[l][k])||PT[k]});document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('lang',l)}catch(e){}kels.forEach(e=>{e.textContent=K[e.dataset.k][l]});calc()}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+const gf=$('gf'),lt=$('lite');
+function setLite(x){document.body.classList.toggle('lite',x);gf.disabled=x;lt.setAttribute('aria-pressed',x);try{localStorage.setItem('lite',x?'1':'0')}catch(e){}}
+lt.onclick=()=>setLite(!document.body.classList.contains('lite'));
+if('speechSynthesis' in window){
+ document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>{speechSynthesis.cancel();const s=new SpeechSynthesisUtterance($(b.dataset.say).innerText);s.lang=lang==='en'?'en-GB':'pt-PT';speechSynthesis.speak(s)});
+ $('stop').onclick=()=>speechSynthesis.cancel();
+}else{$('nosay').hidden=false}
+const MERCHANTS=[/* {name:'Mercearia Mama Rosa',area:'Matola',what:'Mercearia'} */];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('mlist').innerHTML=MERCHANTS.map(m=>`<li><b>${esc(m.name)}</b> · ${esc(m.area)} · ${esc(m.what)}</li>`).join('');
+$('nomerch').hidden=MERCHANTS.length>0;
+$('openmap').onclick=()=>{$('mapbox').innerHTML='<iframe title="Mapa / Map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=32.40,-26.06,32.70,-25.85&layer=mapnik"></iframe>'};
+$('mk').onclick=()=>{const n=$('bn').value.trim(),a=$('ba').value.trim().replace(/^bitcoincash:/i,'').toLowerCase();const ok=n&&/^[qpzr][a-z0-9]{40,}$/.test(a);$('perr').hidden=!!ok;if(!ok)return;const q=qrcode(0,'M');q.addData('bitcoincash:'+a);q.make();$('qr').innerHTML=q.createSvgTag(6,0);$('pn').textContent=n;$('pa').textContent='bitcoincash:'+a;$('poster').hidden=false};
+$('pr').onclick=()=>window.print();
+$('cp').onclick=()=>{const b=$('cp');navigator.clipboard.writeText(ADDR).then(()=>{b.textContent=K.copied[lang];setTimeout(()=>{b.textContent=K.copy[lang]},1800)}).catch(()=>{})};
+window.addEventListener('load',()=>{try{const q=qrcode(0,'M');q.addData(ADDR);q.make();$('fqr').innerHTML=q.createSvgTag(4,0)}catch(e){}});
+let sl=null,sv=null;try{sl=localStorage.getItem('lang');sv=localStorage.getItem('lite')}catch(e){}
+setLite(sv==='1'||(sv===null&&!!(navigator.connection&&navigator.connection.saveData)));
+setLang(sl||(navigator.language||'').startsWith('en')?(sl||'en'):'pt');
+</script>
+</body>
+</html>
